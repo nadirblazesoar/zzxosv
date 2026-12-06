@@ -1,0 +1,18 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+services:
+  politisignal:
+    build: .
+    container_name: politisignal-ai
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8501}:8501"
+    env_file:
+      - .env
+    environment:
+      DB_PATH: /data/posts.db
+    volumes:
+      - politisignal_data:/data
+      - .:/app
+
+volumes:
+  politisignal_data:

@@ -1,0 +1,38 @@
+# Environment variables and API keys
+.env
+*.env
+!.env.example
+
+# SQLite Databases & WAL logs
+*.db
+*.db-wal
+*.db-shm
+posts.db*
+/data/*.db
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Background process locks & pids
+.monitor_worker.lock
+.monitor_worker.pid
+
+# Streamlit local runtime state
+.streamlit/secrets.toml
+
+# System files
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.backup_*
